@@ -1,0 +1,24 @@
+# helpers check the submodules on GitHub (K3)
+name: submodule NOT
+on:
+        push:
+                branches: ["helpers/**"]
+        workflow_dispatch:
+permissions:
+        contents: read
+jobs:
+        check:
+                runs-on: ubuntu-latest
+                steps:
+                        -
+                                uses: actions/checkout@v4
+                                with:
+                                        submodules: false
+                        -
+                                name: K3 per submodule
+                                env:
+                                        T: >-
+                                                ${{ secrets.SUBMODULE_TOKEN }}
+                                run: >-
+                                        bash helpers/submodule-check.sh
+                                        | tee -a "$GITHUB_STEP_SUMMARY"
