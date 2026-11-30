@@ -1,0 +1,6 @@
+[submodule "deps/hash-core"]
+	path = deps/hash-core
+	url = ../hash-core
+[submodule "deps/hybrid-frame"]
+	path = deps/hybrid-frame
+	url = ../hybrid-frame
