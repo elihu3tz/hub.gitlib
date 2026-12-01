@@ -1,0 +1,50 @@
+SEED EXPORT / 1
+STATUS: EXECUTED
+RUN: 10
+SOLVER: Z3 version 5.4.1 - 64 bit
+
+INPUT: state_5.smt2 (attachment, byte-identical copy)
+BYTES: 10394
+SHA256: 37dde223ef6ff18116c2eb1e768c6daacb36c7be19f7333a09936ba49ef8e3a5
+SHA3-256: d6a5c8de7143b2ac6beaad5078d2c9258c8b603f511786f0371f6894523c8f3c
+
+OUTPUT: attachment_script_5.out
+BYTES: 616
+SHA256: e86793b260416223f7d1651515cda6dda3defade8b301cb16d6dac1c65c846eb
+SHA3-256: 33bd82ab000e6782ebb89d55ae888c994c2c7b08fdcd45be2ad119d0bd7acd70
+FROZEN: mode=444 owner=elihu3tz:elihu3tz at=2026-12-01T13:05:20Z
+
+# HASHES REPORTED IN THE SCRIPT COMMENTS vs FILES HERE
+sign-smoke-output.tar.gz  sha1=MATCH  sha256=MATCH
+z3_remainder.zip  sha1=MATCH  sha256=MATCH
+z3_results.zip  NOT PRESENT HERE (no file by this name was created or received in this session; reported sha1 c6d5a28c... and sha256 7a8e4441... not checked)
+
+# SOLVER OUTPUT (verbatim)
+sat
+((VERIFICATION_WEIGHT (/ 3.0 20.0))
+ (INVERSE_WEIGHT (/ 17.0 20.0)))
+((REFLECTION_WEIGHT (/ 51.0 80.0))
+ (INTERPRETATION_WEIGHT (/ 17.0 80.0)))
+((TRUE_COUNT 2.0)
+ (FALSE_COUNT 4.0)
+ (UNKNOWN_COUNT 2.0)
+ (MEMBER_COUNT 8.0))
+((TRUE_WEIGHT (/ 51.0 320.0))
+ (FALSE_WEIGHT (/ 51.0 160.0))
+ (UNKNOWN_WEIGHT (/ 51.0 320.0)))
+((AG_CONTEXT (/ 17.0 20.0))
+ (AG_REG (/ 17.0 80.0))
+ (AG_RESIDUAL_CONTEXT (/ 51.0 80.0)))
+((DELTA_CONTENT 0.0)
+ (DELTA_CONTEXT 3.0)
+ (INVERSE_REFLECTION true))
+((VERIFIED_COMPONENT (/ 3.0 20.0))
+ (INVERSE_COMPONENT (/ 17.0 80.0))
+ (TOTAL_ALLOCATED_WEIGHT 1.0))
+sat
+unsat
+sat
+sat
+sat
+sat
+exit=0
