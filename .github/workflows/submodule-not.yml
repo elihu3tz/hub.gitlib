@@ -1,4 +1,5 @@
 # helpers check the submodules on GitHub (K3)
+# draft: submodule-not.yml @d653da5 + environment + ELS_* env
 name: submodule NOT
 on:
         push:
@@ -9,6 +10,28 @@ permissions:
 jobs:
         check:
                 runs-on: ubuntu-latest
+                environment: .els
+                env:
+                        ELS_ANCHOR_UTC: "2026-12-24T21:30:43Z"
+                        ELS_BARE: "/tmp/ymlc.git"
+                        ELS_BINDING: "U"
+                        ELS_CHNK_BLOB: "03588745506bcec21385d34df063d0dd1e763f42"
+                        ELS_COORDINATE: "f7b5fa3988968894bbc339d6ba504bf8112297b8"
+                        ELS_ENCODING: "u8[]"
+                        ELS_ENV: ".els"
+                        ELS_EXECUTION: "NOT_EXECUTED"
+                        ELS_FRAME: "ubuntu"
+                        ELS_MEMORY_BLOB: "6e44b90d998f115d6cb3e0d4f9e7d01f86796762"
+                        ELS_NAMESPACE: "elihu3tz"
+                        ELS_PACK_BLOB: "0fa90258cd1319606f085a5c7d47c3c70ec4bacb"
+                        ELS_PACK_HEAD: "42d9e0c5a492ade0d7c1b9561d121a26df427f38"
+                        ELS_PACK_PATH: ".els/ymlc.pack/ymlc.pack"
+                        ELS_PROBE_SHA256: "70ac21c2e66ecedb0788c6968ecc16fd0d0f1bebd34ed558ad94eaaaa6537ef0"
+                        ELS_ROOT: "elihu3tz"
+                        ELS_RUNTIME_VERIFIED: "U"
+                        ELS_SOURCE_COMMIT: "dc8b938dd3ace18d116288711db5d23f197c1e88"
+                        ELS_USERSPACE: "/home/user"
+                        ELS_WRITE: "pending_approval"
                 steps:
                         -
                                 uses: actions/checkout@v4
